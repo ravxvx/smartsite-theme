@@ -209,6 +209,9 @@ function smartsite_render_default_home() {
       <div class="ss-float-card card-top"><span>▤</span><div><b>Server & Cloud</b><small>Infrastructure</small></div><i></i></div>
       <div class="ss-float-card card-left"><span>⌘</span><div><b>Open Source</b><small>Business systems</small></div><i></i></div>
       <div class="ss-float-card card-bottom"><span>◇</span><div><b>Secure Networks</b><small>VPN & security</small></div><i></i></div>
+      <div class="ss-float-card card-extra card-tl"><span>◎</span><div><b>Websites & Stores</b><small>WordPress sites</small></div><i></i></div>
+      <div class="ss-float-card card-extra card-mr"><span>✦</span><div><b>AI Automation</b><small>Smarter workflows</small></div><i></i></div>
+      <div class="ss-float-card card-extra card-bl"><span>⬢</span><div><b>Managed Hosting</b><small>Care plans</small></div><i></i></div>
       <div class="ss-orbit-caption">Practical technology. Built around your needs.</div>
     </div></div>
     <div class="ss-container ss-home-techline">

@@ -1,6 +1,6 @@
 <?php
 if (!defined('ABSPATH')) exit;
-define('SMARTSITE_VERSION', '2.3.2');
+define('SMARTSITE_VERSION', '2.5.0');
 define('SMARTSITE_DIR', get_template_directory());
 define('SMARTSITE_URI', get_template_directory_uri());
 

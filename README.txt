@@ -71,3 +71,7 @@ Version 2.3.0: added a homepage contact form section between the FAQ contact pro
 
 
 Version 2.3.0: Adds a styled Fluent Forms newsletter subscription section (form ID 2) above the footer columns. Confirm Fluent Forms form ID 2 is your newsletter subscription form before publishing.
+
+Version 2.4.0: homepage hero cards now float gently, plus three extra cards (Websites & Stores, AI Automation, Managed Hosting). Extra cards are hidden on small phones; motion respects reduced-motion settings.
+
+Version 2.5.0: homepage hero cards now travel slowly around the orbit (JavaScript, one lap about every 75 seconds). They pause on hover; no-JS, phone and reduced-motion visitors keep the static/floating layout.

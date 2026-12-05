@@ -565,3 +565,45 @@ body.woocommerce-checkout a {
 
 /* END SMARTSITE CHECKOUT DESIGN */
 
+
+/* SmartSite 2.4.0 — floating hero cards: gentle motion + three extra cards */
+@keyframes ssFloatA{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes ssFloatB{0%,100%{transform:translate(0,0)}50%{transform:translate(5px,-7px)}}
+@keyframes ssFloatC{0%,100%{transform:translate(0,0)}50%{transform:translate(-5px,8px)}}
+@keyframes ssDot{0%,100%{opacity:1;box-shadow:0 0 0 0 #4ad6b755}50%{opacity:.55;box-shadow:0 0 0 6px #4ad6b700}}
+.ss-orbit .ss-float-card.card-top{animation:ssFloatA 6s ease-in-out infinite}
+.ss-orbit .ss-float-card.card-left{animation:ssFloatB 7s ease-in-out -2s infinite}
+.ss-orbit .ss-float-card.card-bottom{animation:ssFloatC 6.5s ease-in-out -1s infinite}
+.ss-orbit .ss-float-card.card-tl{animation:ssFloatC 7.5s ease-in-out -3s infinite}
+.ss-orbit .ss-float-card.card-mr{animation:ssFloatA 8.5s ease-in-out -4s infinite}
+.ss-orbit .ss-float-card.card-bl{animation:ssFloatB 8s ease-in-out -5s infinite}
+.ss-orbit .ss-float-card:hover{animation-play-state:paused}
+.ss-orbit .ss-float-card i{animation:ssDot 2.6s ease-in-out infinite}
+.ss-orbit .ss-float-card.card-tl{top:5px;left:-3px;right:auto}
+.ss-orbit .ss-float-card.card-mr{right:-3px;left:auto;top:215px}
+.ss-orbit .ss-float-card.card-bl{left:-3px;right:auto;bottom:5px;top:auto}
+@media(prefers-reduced-motion:reduce){.ss-orbit .ss-float-card,.ss-orbit .ss-float-card i{animation:none!important}}
+
+/* SmartSite 2.5.0 — orbiting hero cards (positioned by main.js; CSS float stays as the no-JS fallback) */
+.ss-orbit.is-orbiting .ss-float-card,.ss-orbit.is-orbiting .ss-float-card.card-extra{left:50%;top:50%;right:auto;bottom:auto;animation:none;transition:border-color .3s ease,box-shadow .3s ease;will-change:transform}
+.ss-orbit.is-orbiting .ss-float-card:hover{z-index:5}
+.ss-orbit.is-orbiting .ss-float-card{min-width:0;width:178px;gap:10px;padding:9px 12px}
+.ss-orbit.is-orbiting .ss-float-card>span{width:36px;height:36px;flex:0 0 36px;font-size:20px}
+
+/* phones: compact orbit, all six cards travel (icon + title only) */
+@media(max-width:700px){
+ .ss-home-hero .ss-orbit{height:390px;max-width:420px;margin:10px auto 56px;transform:none}
+ .ss-home-hero .ss-orbit .ss-orbit-core{width:112px;height:112px}
+ .ss-home-hero .ss-orbit .ss-orbit-core strong{font-size:44px}
+ .ss-home-hero .ss-orbit .ss-orbit-core b{font-size:8px;letter-spacing:1.5px;margin-top:8px}
+ .ss-home-hero .ss-orbit .ss-orbit-core small{font-size:6px;letter-spacing:1.5px}
+ .ss-home-hero .ss-orbit .ss-orbit-ring{width:250px;height:190px}
+ .ss-home-hero .ss-orbit .ring-two{width:330px;height:250px}
+ .ss-orbit.is-orbiting .ss-float-card{width:132px;max-width:132px;gap:7px;padding:6px 8px}
+ .ss-orbit.is-orbiting .ss-float-card>span{width:26px;height:26px;flex:0 0 26px;font-size:15px;border-radius:7px}
+ .ss-orbit.is-orbiting .ss-float-card.card-tl,.ss-orbit.is-orbiting .ss-float-card.card-bl{display:none}
+ .ss-orbit.is-orbiting .ss-float-card{width:144px;max-width:144px}
+ .ss-orbit.is-orbiting .ss-float-card b{font-size:10.5px;line-height:1.2;white-space:nowrap}
+ .ss-orbit.is-orbiting .ss-float-card small,.ss-orbit.is-orbiting .ss-float-card i{display:none}
+}
+.ss-orbit.is-orbiting .ss-orbit-node{left:50%;top:50%;right:auto;bottom:auto;margin:-4.5px 0 0 -4.5px;animation:none;will-change:transform}
