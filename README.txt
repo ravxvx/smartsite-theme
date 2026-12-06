@@ -77,3 +77,5 @@ Version 2.4.0: homepage hero cards now float gently, plus three extra cards (Web
 Version 2.5.0: homepage hero cards now travel slowly around the orbit (JavaScript, one lap about every 75 seconds). They pause on hover; no-JS, phone and reduced-motion visitors keep the static/floating layout.
 
 Version 2.6.0: hero orbit gets glowing dashed links from the core to each card and a depth effect (cards at the front are larger and brighter, cards at the back smaller and dimmer). Card titles stay on one line on desktop.
+
+Version 2.7.0: SmartSite S logo mark in the orbit core, header and footer; electric pulses travel along the links; phones show six orbiting cards.

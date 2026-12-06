@@ -205,7 +205,7 @@ function smartsite_render_default_home() {
       <div class="ss-orbit-glow"></div>
       <div class="ss-orbit-ring ring-one"></div><div class="ss-orbit-ring ring-two"></div>
       <span class="ss-orbit-node node-one"></span><span class="ss-orbit-node node-two"></span><span class="ss-orbit-node node-three"></span>
-      <div class="ss-orbit-core"><strong>S</strong><b>SMARTSITE</b><small>CONNECTED IT</small></div>
+      <div class="ss-orbit-core"><img class="ss-core-logo" src="<?php echo esc_url(SMARTSITE_URI . '/assets/img/smartsite-s.png'); ?>" width="64" height="74" alt="SmartSite" decoding="async"><b>SMARTSITE</b><small>CONNECTED IT</small></div>
       <div class="ss-float-card card-top"><span>▤</span><div><b>Server & Cloud</b><small>Infrastructure</small></div><i></i></div>
       <div class="ss-float-card card-left"><span>⌘</span><div><b>Open Source</b><small>Business systems</small></div><i></i></div>
       <div class="ss-float-card card-bottom"><span>◇</span><div><b>Secure Networks</b><small>VPN & security</small></div><i></i></div>
