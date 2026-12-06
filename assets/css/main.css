@@ -607,3 +607,11 @@ body.woocommerce-checkout a {
  .ss-orbit.is-orbiting .ss-float-card small,.ss-orbit.is-orbiting .ss-float-card i{display:none}
 }
 .ss-orbit.is-orbiting .ss-orbit-node{left:50%;top:50%;right:auto;bottom:auto;margin:-4.5px 0 0 -4.5px;animation:none;will-change:transform}
+
+/* 2.6.0 — glowing links to the core + depth */
+.ss-orbit-links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;overflow:visible;display:none}
+.ss-orbit.is-orbiting .ss-orbit-links{display:block}
+.ss-orbit-links line{stroke:#4ad6e8;stroke-width:1.2;stroke-linecap:round;stroke-dasharray:3 6;filter:drop-shadow(0 0 4px #4ad6e8aa)}
+@media(prefers-reduced-motion:reduce){.ss-orbit-links{display:none!important}}
+.ss-orbit.is-orbiting .ss-float-card b{white-space:nowrap}
+@media(min-width:701px){.ss-orbit.is-orbiting .ss-float-card{width:184px}.ss-orbit.is-orbiting .ss-float-card b{font-size:14px}}

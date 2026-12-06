@@ -16,6 +16,11 @@ document.addEventListener('DOMContentLoaded',function(){
  var cards=[].slice.call(orbit.querySelectorAll('.ss-float-card'));
  if(!cards.length)return;
  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)');
+ var NS='http://www.w3.org/2000/svg';
+ var svg=document.createElementNS(NS,'svg');
+ svg.setAttribute('class','ss-orbit-links');svg.setAttribute('aria-hidden','true');
+ var lines=cards.map(function(){var l=document.createElementNS(NS,'line');svg.appendChild(l);return l;});
+ orbit.insertBefore(svg,orbit.firstChild);
  var paused=false,last=0,t=0,raf=0,running=false;
  var PERIOD=75; /* seconds for one full lap */
  cards.forEach(function(c){
@@ -32,8 +37,17 @@ document.addEventListener('DOMContentLoaded',function(){
    var a=(t/PERIOD)*2*Math.PI+(i/n)*2*Math.PI-Math.PI/2;
    var bob=Math.sin(t*1.3+i*1.7)*4;
    var x=Math.cos(a)*rx,y=Math.sin(a)*ry+bob;
-   c.style.transform='translate3d(calc(-50% + '+x.toFixed(1)+'px),calc(-50% + '+y.toFixed(1)+'px),0)';
+   var d=(Math.sin(a)+1)/2; /* 0 = back (top), 1 = front (bottom) */
+   var sc=.9+.12*d;
+   c.style.transform='translate3d(calc(-50% + '+x.toFixed(1)+'px),calc(-50% + '+y.toFixed(1)+'px),0) scale('+sc.toFixed(3)+')';
+   c.style.opacity=(.72+.28*d).toFixed(2);
+   c.style.zIndex=String(2+Math.round(d*10));
+   var l=lines[cards.indexOf(c)];
+   l.setAttribute('x1',W/2);l.setAttribute('y1',H/2);
+   l.setAttribute('x2',(W/2+x).toFixed(1));l.setAttribute('y2',(H/2+y).toFixed(1));
+   l.style.opacity=(.25+.55*d).toFixed(2);l.style.display='';
   }
+  cards.forEach(function(c,k){if(vis.indexOf(c)<0)lines[k].style.display='none';});
  }
  var rings=[orbit.querySelector('.ring-one'),orbit.querySelector('.ring-two')];
  var nodes=[
@@ -75,7 +89,8 @@ document.addEventListener('DOMContentLoaded',function(){
  function stop(){
   running=false;cancelAnimationFrame(raf);
   orbit.classList.remove('is-orbiting');
-  cards.forEach(function(c){c.style.transform='';});
+  cards.forEach(function(c){c.style.transform='';c.style.opacity='';c.style.zIndex='';});
+  lines.forEach(function(l){l.style.display='none';});
   nodes.forEach(function(n){if(n.el)n.el.style.transform='';});
  }
  function sync(){if(enabled())start();else stop();}
