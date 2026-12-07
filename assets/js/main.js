@@ -108,3 +108,26 @@ document.addEventListener('DOMContentLoaded',function(){
  if(reduce&&reduce.addEventListener)reduce.addEventListener('change',sync);
  sync();
 });
+
+/* SmartSite 2.8.0 — Form Guard: hidden honeypot + browser marker + fill time for Fluent Forms */
+(function(){
+ var t0=Date.now();
+ function field(f,name,type){
+  var el=f.querySelector('input[name="'+name+'"]');
+  if(!el){el=document.createElement('input');el.type=type;el.name=name;f.appendChild(el);}
+  return el;
+ }
+ function stamp(){
+  var forms=document.querySelectorAll('form.frm-fluent-form');
+  for(var i=0;i<forms.length;i++){
+   var f=forms[i];
+   var hp=field(f,'ss_website','text');
+   hp.tabIndex=-1;hp.autocomplete='off';hp.setAttribute('aria-hidden','true');
+   hp.style.cssText='position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0;pointer-events:none';
+   field(f,'ss_js','hidden').value='ok';
+   field(f,'ss_t','hidden').value=String(Date.now()-t0);
+  }
+ }
+ ['pointerdown','keydown','input','change','click','touchstart'].forEach(function(ev){document.addEventListener(ev,stamp,true);});
+ if(document.readyState!=='loading')stamp();else document.addEventListener('DOMContentLoaded',stamp);
+})();
