@@ -19,6 +19,9 @@ function smartsite_enqueue_assets() {
     wp_enqueue_style('smartsite-style', get_stylesheet_uri(), array(), filemtime(get_theme_file_path('/style.css')));
     wp_enqueue_style('smartsite-main', SMARTSITE_URI . '/assets/css/main.css', array('smartsite-style'), filemtime(get_theme_file_path('/assets/css/main.css')));
     wp_enqueue_script('smartsite-main', SMARTSITE_URI . '/assets/js/main.js', array(), SMARTSITE_VERSION, true);
+    if (is_singular('post')) {
+        wp_enqueue_script('smartsite-article', SMARTSITE_URI . '/assets/js/article.js', array(), SMARTSITE_VERSION, true);
+    }
 }
 add_action('wp_enqueue_scripts','smartsite_enqueue_assets');
 

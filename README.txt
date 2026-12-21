@@ -80,6 +80,7 @@ Version 2.6.0: hero orbit gets glowing dashed links from the core to each card a
 
 Version 2.7.0: SmartSite S logo mark in the orbit core, header and footer; electric pulses travel along the links; phones show six orbiting cards.
 
+Version 2.9.0: Article redesign — hero image, reading time, sticky table of contents, reading progress bar, styled lists, tables, FAQ, callouts, CTA box and related posts.
 Version 2.8.2: Blog cards — images are no longer cropped.
 Version 2.8.1: Blog — styled pagination (Newer / Older), consistent card images, managed-hosting band under the post list.
 Version 2.8.0: SmartSite Form Guard — spam protection for Fluent Forms (honeypot, browser marker, minimum fill time, gibberish and phone checks, per-IP hourly limit).
