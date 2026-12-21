@@ -708,10 +708,10 @@ body.woocommerce-checkout a {
 .ss-prose .ss-takeaways h2:before{display:none}
 .ss-prose .ss-takeaways ul{margin:0}
 .ss-prose .ss-takeaways ul li{background:#0a1d2f66;border-color:#1c4361}
-.ss-prose .ss-choice{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:18px;margin:30px 0}
-.ss-prose .ss-choice>div{padding:26px;border:1px solid var(--ss-line);border-top:4px solid var(--ss-cyan);border-radius:16px;background:var(--ss-panel)}
-.ss-prose .ss-choice>div:nth-child(2){border-top-color:var(--ss-blue)}
-.ss-prose .ss-choice>div:nth-child(3){border-top-color:#4ad6b7}
+.ss-prose .ss-choice>.wp-block-group__inner-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:18px;margin:30px 0}
+.ss-prose .ss-choice>.wp-block-group__inner-container>.wp-block-group{padding:26px;border:1px solid var(--ss-line);border-top:4px solid var(--ss-cyan);border-radius:16px;background:var(--ss-panel)}
+.ss-prose .ss-choice>.wp-block-group__inner-container>.wp-block-group:nth-child(2){border-top-color:var(--ss-blue)}
+.ss-prose .ss-choice>.wp-block-group__inner-container>.wp-block-group:nth-child(3){border-top-color:#4ad6b7}
 .ss-prose .ss-choice h3{margin:0 0 10px;font-size:20px}
 .ss-prose .ss-choice p:last-child{margin:0;font-size:16px;line-height:1.7}
 .ss-prose details.wp-block-details{margin:0 0 12px;padding:0;border:1px solid var(--ss-line);border-radius:14px;background:var(--ss-panel);overflow:hidden}
