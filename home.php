@@ -22,12 +22,32 @@ get_header();
                     </article>
                 <?php endwhile; ?>
 
-                <?php the_posts_pagination(); ?>
-
             <?php else : ?>
                 <p>No posts found.</p>
             <?php endif; ?>
         </div>
+
+        <?php
+        the_posts_pagination(array(
+            'mid_size'  => 1,
+            'prev_text' => '<span aria-hidden="true">&larr;</span> Newer',
+            'next_text' => 'Older <span aria-hidden="true">&rarr;</span>',
+        ));
+        ?>
+
+        <section class="ss-blog-hosting" aria-labelledby="ss-blog-hosting-title">
+            <span class="ss-kicker">SMARTSITE / MANAGED HOSTING</span>
+            <h2 id="ss-blog-hosting-title">Open-source systems, hosted and maintained for you</h2>
+            <p>We install, update, back up and monitor the tools covered in these articles, so your team can just use them.</p>
+            <div class="ss-blog-hosting-grid">
+                <a href="/product/openproject-managed-hosting/"><b>OpenProject</b><span>Projects &amp; roadmaps</span><em>from &euro;79/mo</em></a>
+                <a href="/product/plane-managed-hosting/"><b>Plane</b><span>Modern task &amp; sprint tracking</span><em>from &euro;59/mo</em></a>
+                <a href="/product/glpi-managed-hosting/"><b>GLPI</b><span>IT helpdesk &amp; inventory</span><em>from &euro;49/mo</em></a>
+                <a href="/product/snipe-it-managed-hosting/"><b>Snipe-IT</b><span>IT asset tracking</span><em>from &euro;39/mo</em></a>
+                <a href="/product/erpnext-managed-hosting/"><b>ERPNext</b><span>Sales, stock &amp; accounts</span><em>from &euro;129/mo</em></a>
+            </div>
+            <a class="ss-button ss-button-primary" href="/hosting-maintenance-plans/">See all hosting plans <span aria-hidden="true">&rarr;</span></a>
+        </section>
     </div>
 </main>
 <?php get_footer(); ?>
