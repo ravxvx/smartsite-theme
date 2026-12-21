@@ -629,7 +629,7 @@ body.woocommerce-checkout a {
 .ss-post-card{display:flex;flex-direction:column;transition:border-color .2s ease,transform .2s ease}
 .ss-post-card:hover{border-color:#2d7897;transform:translateY(-3px)}
 .ss-post-card>a:first-child{display:block}
-.ss-post-card>a:first-child img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;margin-bottom:18px}
+.ss-post-card>a:first-child img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:contain;background:#081725;margin-bottom:18px}
 .ss-post-card h2{font-size:clamp(22px,2vw,28px);line-height:1.22;letter-spacing:-.8px;margin:0 0 12px}
 .ss-post-card p{font-size:15px;line-height:1.7;margin:0 0 16px}
 .ss-post-card>a:last-child{margin-top:auto}
